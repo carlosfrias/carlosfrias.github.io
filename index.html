@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Mail Tool</title>
+<meta name="description" content="Local Mail Tool — a personal, local-only command-line tool for reading your own Gmail mailbox.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1>Local Mail Tool</h1>
+  <p class="lede">A personal command-line tool that reads your own Gmail mailbox on your own computer. It cannot send mail, and it never sends your data anywhere.</p>
+
+  <h2>What it does</h2>
+  <p>Local Mail Tool runs on your Mac and connects to Google&rsquo;s Gmail API using a local OAuth client that you authorize yourself. It is used for one thing: reading and organising mail in your own account, so an assistant can help you triage what is in the inbox.</p>
+  <ul>
+    <li>Reads messages and their metadata.</li>
+    <li>Reads drafts, and lists and manages label definitions.</li>
+    <li>Reports the mailbox profile so a tool can confirm which account it is talking to.</li>
+  </ul>
+
+  <h2>What it cannot do</h2>
+  <p>It cannot send email, create or edit drafts, move messages between folders, or change any of your Gmail settings. The access it requests does not include the ability to send, and the tool contains no code path that could send, even if it were instructed to.</p>
+
+  <h2>Where your data goes</h2>
+  <p>Nowhere. There is no server behind this tool. The OAuth credentials live on your machine, encrypted at rest. Mail content stays on your machine. There is no analytics service, no telemetry, and no third party involved.</p>
+
+  <h2>How to remove it</h2>
+  <p>Revoke the access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, which ends the authorization at Google, and delete the local credential files. Both are described in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Details</h2>
+  <ul>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li><a href="terms.html">Terms of service</a></li>
+  </ul>
+</main>
+</body>
+</html>
